@@ -1,1 +1,3 @@
 Welcome to the HowTo-Isaac-SDK wiki!
+
+It is important to go through the [Isaac SDK documentation](https://docs.nvidia.com/isaac/isaac/doc/index.html) first, before proceeding with [understanding Bazel for Isaac SDK](https://github.com/JM-Yaz/HowTo-Isaac-SDK/wiki/Understanding-Isaac-SDK:-Bazel-for-Isaac-SDK) and then understanding the [creation of an Isaac SDK component](https://github.com/JM-Yaz/HowTo-Isaac-SDK/wiki/Understanding-Isaac-SDK:-Creating-a-Component-for-a-working-application).
