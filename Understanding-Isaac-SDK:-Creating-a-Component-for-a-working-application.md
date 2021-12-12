@@ -37,7 +37,7 @@ drwxr-xr-x 73 jeanmarie jeanmarie 4096 Feb 23 09:31 ..
 -rw-r--r--  1 jeanmarie jeanmarie 6448 Feb 22 16:28 BUILD
 ```
 
-Please note that the choice of this location for the component file is strictly subjective. However, most modules and components are located under this directory and I thought of following the convention initiated by the ISAAC developers to add up new packages.
+> Please note that the choice of this location for the component file is strictly subjective. However, most modules and components are located under this directory and I thought of following the convention initiated by the ISAAC developers to add up new packages.
 
   
 
